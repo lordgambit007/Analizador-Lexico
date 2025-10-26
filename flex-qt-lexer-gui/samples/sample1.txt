@@ -1,0 +1,9 @@
+int main() {
+  // Comentario de una línea
+  float x = 3.14;
+  if (x >= 1.0) {
+    x = x + 1;
+  } else {
+    x = 0;
+  }
+}

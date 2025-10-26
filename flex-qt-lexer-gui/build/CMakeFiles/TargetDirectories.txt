@@ -1,0 +1,9 @@
+C:/Users/LordGamBiT/Desktop/flex-qt-lexer-gui/build/CMakeFiles/FlexQtLexerGUI.dir
+C:/Users/LordGamBiT/Desktop/flex-qt-lexer-gui/build/CMakeFiles/edit_cache.dir
+C:/Users/LordGamBiT/Desktop/flex-qt-lexer-gui/build/CMakeFiles/rebuild_cache.dir
+C:/Users/LordGamBiT/Desktop/flex-qt-lexer-gui/build/CMakeFiles/list_install_components.dir
+C:/Users/LordGamBiT/Desktop/flex-qt-lexer-gui/build/CMakeFiles/install.dir
+C:/Users/LordGamBiT/Desktop/flex-qt-lexer-gui/build/CMakeFiles/install/local.dir
+C:/Users/LordGamBiT/Desktop/flex-qt-lexer-gui/build/CMakeFiles/install/strip.dir
+C:/Users/LordGamBiT/Desktop/flex-qt-lexer-gui/build/CMakeFiles/FlexQtLexerGUI_autogen_timestamp_deps.dir
+C:/Users/LordGamBiT/Desktop/flex-qt-lexer-gui/build/CMakeFiles/FlexQtLexerGUI_autogen.dir
